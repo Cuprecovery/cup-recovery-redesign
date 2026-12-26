@@ -113,10 +113,18 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .potential-message { margin-top: 14px; }
 .potential-lead { margin: 0; color: #314536; font-family: var(--serif); font-size: clamp(14px, 1.3vw, 16px); font-weight: 600; line-height: 1.5; }
 .potential-body { margin: 8px 0 0; color: #576254; font-size: 11px; line-height: 1.6; }
+.potential-vision-intro { margin: 12px 0 0; color: #735b31; font-family: var(--serif); font-size: 13px; font-style: italic; font-weight: 600; line-height: 1.45; }
+.potential-flow { display: grid; gap: 9px; margin-top: 13px; }
+.potential-flow-step { display: grid; grid-template-columns: 126px minmax(0, 1fr); align-items: start; gap: 11px; padding-top: 8px; border-top: 1px solid rgb(157 130 78 / 35%); }
+.potential-flow-label { display: grid; gap: 3px; }
+.potential-flow-label strong { color: #87672c; font-size: 8px; font-weight: 700; letter-spacing: .08em; line-height: 1.35; }
+.potential-flow-label small { color: #735b31; font-family: var(--serif); font-size: 10px; line-height: 1.35; }
+.potential-flow-step p { margin: 0; color: #4c5148; font-size: 10px; line-height: 1.5; }
+.potential-mantra { margin: 13px 0 0; padding: 10px 12px; border-left: 2px solid #bd9955; background: rgb(212 180 111 / 12%); color: #70572d; font-family: var(--serif); font-size: 12px; font-style: italic; font-weight: 600; line-height: 1.5; }
 .potential-link { display: inline-flex; align-items: center; gap: 12px; margin-top: 12px; padding-bottom: 5px; border-bottom: 1px solid #a17a35; color: #36553b; font-size: 11px; font-weight: 700; text-decoration: none; }
 .potential-link:hover { color: #8a6529; }
 .potential-art { width: 100%; max-width: 570px; justify-self: end; margin: 0; overflow: hidden; border: 1px solid rgb(119 95 51 / 35%); border-radius: 2px; background: #e8e1d4; box-shadow: 0 14px 34px rgb(66 59 37 / 13%); }
-.potential-art img { width: 100%; height: auto; aspect-ratio: 1; display: block; object-fit: contain; }
+.potential-art img { width: 100%; height: auto; display: block; object-fit: contain; }
 
 .gospel-section { padding: 39px 0 34px; border-block: 1px solid rgb(212 180 111 / 38%); background: #302b26; color: #f5f0e7; }
 .gospel-layout { display: grid; grid-template-columns: 1fr .92fr; align-items: center; column-gap: 45px; row-gap: 17px; }
@@ -269,6 +277,9 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   .potential-copy h2 { max-width: 520px; font-size: clamp(39px, 10vw, 51px); }
   .potential-lead { font-size: 15px; }
   .potential-body { font-size: 11px; }
+  .potential-flow { gap: 8px; margin-top: 11px; }
+  .potential-flow-step { grid-template-columns: 116px minmax(0, 1fr); gap: 9px; }
+  .potential-flow-step p { font-size: 10px; }
   .potential-art { width: min(100%, 480px); justify-self: center; }
 }
 
@@ -278,6 +289,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   .potential-copy h2 { font-size: 42px; }
   .potential-lead { font-size: 14px; }
   .potential-body { font-size: 11px; }
+  .potential-flow-step { grid-template-columns: 116px minmax(0, 1fr); gap: 9px; }
   .potential-art { width: min(100%, 430px); justify-self: start; }
 }
 
