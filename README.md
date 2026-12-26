@@ -29,25 +29,17 @@ font hosts.
 
 ## Connect the contact form
 
-The form posts to Formspree from the static site and includes a honeypot spam
-field. It needs the unique endpoint Formspree creates for your account; no
-endpoint has been fabricated or added.
+The form posts to the configured Formspree endpoint from the static site and
+includes a honeypot spam field. Its endpoint is
+`https://formspree.io/f/mvkrdrye`; Formspree account access is needed to confirm
+the recipient and delivery settings.
 
-1. Create a free account at [Formspree](https://formspree.io/) using
-   `Cuprecovery26@gmail.com`, then verify the address.
-2. Create a new form in Formspree and set its recipient to
-   `Cuprecovery26@gmail.com`.
-3. Copy the endpoint URL Formspree generates for that form.
-4. In `index.html`, paste that exact URL into the empty
-   `data-formspree-endpoint` value on `#contact-form`.
-5. Publish the updated static site and submit a test message. Verify receipt
-   through Formspree before sharing the live site.
-
-The form displays a success message only when Formspree accepts the submission,
-and displays an error if the endpoint is missing or the request fails. Until
-the endpoint is configured, visitors can still call `502-822-9155` or email
-`Cuprecovery26@gmail.com` directly. No Formspree secret or Stripe payment key
-is included.
+The page displays an in-place success message only when Formspree accepts the
+submission, and a helpful error if the request fails. The submit button is
+disabled while a request is in progress. A successful browser-mocked test
+confirms the client flow; actual message delivery has not been verified. Call
+`502-822-9155` or email `Cuprecovery26@gmail.com` directly as alternatives. No
+Formspree secret or Stripe payment key is included.
 
 The Gospel is central to the page, with brief ESV excerpts from Matthew 25,
 John 14:6, and Romans 5:8. Each quotation is labeled and linked to its full ESV
