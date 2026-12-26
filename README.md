@@ -12,6 +12,7 @@ that remains disabled until Stripe is configured.
 - `script.js` — accessible mobile navigation, Formspree submission, contact feedback, and current-year footer.
 - `favicon.svg` — matching Cup Recovery cross-and-cup browser icon.
 - `assets/hero-hopeful-horizon.png` — user-provided local hero photograph. Its licensing status has not been independently verified.
+- `assets/pouring-hope-cup-recovery.png` — user-provided Cup Recovery pouring-cup artwork used in the “Celebrating Unleashed Potential” section.
 
 ## Preview
 
